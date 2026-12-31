@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="README.md">🇬🇧 English</a> | <strong>🇩🇪 Deutsch</strong>
+</p>
+
 # xSpider
 
 Ein robuster, multithreaded Web-Spider in Python mit intelligentem Proxy-Management, Latenz-Scoring, automatischem Hintergrund-Re-Check, HTML-Tag-/Regex-Suche und zweizeiliger Live-Terminal-UI.

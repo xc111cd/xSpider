@@ -1,0 +1,14 @@
+# Copy this file to "proxies.txt" and add your own proxies.
+# Blank lines and comments (#) are ignored.
+
+# --- 1. Proxychains format ---
+socks5 203.0.113.10 1080
+socks5 198.51.100.20 10808 username password
+http 192.0.2.30 8080
+
+# --- 2. Standard proxy URL format ---
+socks5h://203.0.113.11:1080
+http://user:pass@192.0.2.31:8080
+
+# --- 3. Shorthand host:port format (automatically treated as socks5h://) ---
+203.0.113.12:1080

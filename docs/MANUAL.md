@@ -1,3 +1,5 @@
+> **🇬🇧 English** | [🇩🇪 Deutsch](MANUAL.de.md) · [← Back to README](../README.md)
+
 # xSpider – Complete User & Technical Manual
 
 This manual covers architecture, installation, CLI arguments, search modes, proxy formats, internal configuration, output schemas, and troubleshooting for `spider.py`.

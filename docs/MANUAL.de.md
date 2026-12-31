@@ -1,3 +1,5 @@
+> [🇬🇧 English](MANUAL.md) | **🇩🇪 Deutsch** · [← Zurück zur README](../README.de.md)
+
 # xSpider – Vollständiges Handbuch
 
 Dieses Handbuch beschreibt Aufbau, Konfiguration, alle Kommandozeilen-Optionen, Suchmodi, Proxy-Dateiformate, Ausgabeformate und Fehlerbehebung von `spider.py`.

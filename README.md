@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>🇬🇧 English</strong> | <a href="README.de.md">🇩🇪 Deutsch</a>
+</p>
+
 # xSpider
 
 A resilient, multithreaded Python web spider featuring intelligent SOCKS5/HTTP proxy management, EMA latency scoring, automatic background proxy re-checking, visible-text/HTML-tag/regex search, and a flicker-free 2-line live terminal UI.
